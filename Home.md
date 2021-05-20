@@ -1,5 +1,6 @@
 Welcome to the Clappform wiki!
 
+Here you can find information about our systems:
 
-[https://github.com/bharkema/Clappformwiki/wiki/Data-import](Data import)
+- Data import <https://github.com/bharkema/Clappformwiki/wiki/Data-import>
 
