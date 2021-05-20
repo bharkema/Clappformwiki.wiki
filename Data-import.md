@@ -53,7 +53,7 @@ The user can enter a file name without extension. This field is not required to 
 
 ![Direct](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/addimportDirect.PNG)
 
-Collection update method 
+### Collection update method 
 Choose one of the methods to update the collection of this import. The modes that the user can choose from: 
 - Synchronize: This method deletes all the current data from the collection and replaces it with the new data.
 - Add: When using the add method all the new data is stacked on top of the current data, and is retained inside the same data collection.
