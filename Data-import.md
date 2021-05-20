@@ -6,9 +6,11 @@ Behind each import row there are four action buttons with each a specific functi
 
 ### - Import overview: 
 Brings the user to the import overview screen of the current import. 
+![openlink](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Openlinkpicture.png)
 
 ### - Deactivate import: 
 Deactivate updates on the current import, when the action is successfully conducted the status should change from “Yes” to “No”. The import will still remain intact in the import dashboard, no data will be lost nor updated after deactivating the import.
+![disable](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Disable-import.png)
 
 ### - Activate import: 
 when an import has been deactivated you can simply activate it by clicking this button. When successfully conducted the status should change from “No” to “Yes”. From now on the current import will be active and all incoming updates can be assigned.
@@ -21,7 +23,7 @@ To delete an import completely the user can click the “delete import” button
 # Creating a new import
 To create a new import the user can navigate to the plus icon next to the search bar in the right corner at the top of the dashboard. A form appears in the middle of the screen.
 
- ![add screen](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Addimportscreen.png)
+![add screen](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Addimportscreen.png)
 
 The user can successfully add a new import by providing the information that’s needed in the form. Each import must contain of a name, description and import type. 
 If the required fields are filled in correctly the “Create” button in the right corner will be enabled and the user gets a pop-up whether the import has succeeded or failed. When the import has successfully been created the user will be redirected to the import overview of the current import. In the case of failure an error message will be displayed containing either the front-end error message or the error from the back-end.
