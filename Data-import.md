@@ -38,6 +38,9 @@ General form settings
 - Import type – Choose the import type that you would like. At this moment the user has the option to choose between 2 import types: ‘SFTP’ and ‘Direct Import’. The information that needs to be provided can differ after selecting one of the types.
 
 ## SFTP form settings
+
+![SFTP](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/addimportSFTP.PNG)
+
 ### Collection update method 
 Choose one of the 3 methods to update the collection of this import. The modes that the user can choose from:
 - Synchronize: This method deletes all the current data from the collection and replaces it with the new data.
@@ -47,6 +50,9 @@ Choose one of the 3 methods to update the collection of this import. The modes t
 The user can enter a file name without extension. This field is not required to successfully create an import.
 
 ## Direct import form settings
+
+![Direct](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/addimportDirect.PNG)
+
 - Collection update method – Choose one of the methods to update the collection of this import. The modes that the user can choose from: 
 - Synchronize: This method deletes all the current data from the collection and replaces it with the new data.
 - Add: When using the add method all the new data is stacked on top of the current data, and is retained inside the same data collection.
@@ -110,4 +116,6 @@ In the last widget the user can look into all the changes / updates that has bee
 - Response: Shows if the update / changes has succeed or failed
 
 The user can scroll through the whole data-table or can filter these actions on one of the details to organize the actions and have a better overview. If it is a specific action that needs to be found it is recommended to use the search bar instead.
+
+For more info please contact your Clappform contact
 
