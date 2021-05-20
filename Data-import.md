@@ -47,7 +47,7 @@ Choose one of the methods to update the collection of this import. The modes tha
 - Add: When using the add method all the new data is stacked on top of the current data, and is retained inside the same data collection.
 - Update: This method updates the data based on a specific key, by default it is the id key. The system checks the new data first, if the data is unknown it adds the data and updates the collection. 
 ### File Name 
-The user can enter a file name without extension. This field is not required to successfully create an import.
+The user can enter a file name without extension. The SFTP-route will use this file name to update the data collection. 
 
 ## Direct import form settings
 
