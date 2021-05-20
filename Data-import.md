@@ -20,7 +20,9 @@ To delete an import completely the user can click the “delete import” button
 
 # Creating a new import
 To create a new import the user can navigate to the plus icon next to the search bar in the right corner at the top of the dashboard. A form appears in the middle of the screen.
- 
+
+ ![add screen](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Addimportscreen.png)
+
 The user can successfully add a new import by providing the information that’s needed in the form. Each import must contain of a name, description and import type. 
 If the required fields are filled in correctly the “Create” button in the right corner will be enabled and the user gets a pop-up whether the import has succeeded or failed. When the import has successfully been created the user will be redirected to the import overview of the current import. In the case of failure an error message will be displayed containing either the front-end error message or the error from the back-end.
 General form settings
