@@ -6,10 +6,12 @@ Behind each import row there are four action buttons with each a specific functi
 
 ### - Import overview: 
 Brings the user to the import overview screen of the current import. 
+
 ![openlink](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Openlinkpicture.png)
 
 ### - Deactivate import: 
 Deactivate updates on the current import, when the action is successfully conducted the status should change from “Yes” to “No”. The import will still remain intact in the import dashboard, no data will be lost nor updated after deactivating the import.
+
 ![disable](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Disable-import.png)
 
 ### - Activate import: 
