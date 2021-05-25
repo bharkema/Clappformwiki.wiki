@@ -3,6 +3,20 @@
 ![errocodes 1](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Error%20codes1.PNG)
 ![errorcodes2](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Error%20codes2.PNG)
 
+## Legend
+* Ixxx = Import script error
+* Dxxx = Dropin error
+* Sxxx = SFTP error
+
+* x0xx = Find error
+* x1xx = Create error
+* x2xx = Delete error
+* x3xx = Update error
+* x4xx = Collection error
+* x5xx = Import settings error
+* x6xx = Filereader error
+
+
 ***
 
 ## Import.cpp
