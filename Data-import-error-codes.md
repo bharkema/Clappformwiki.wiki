@@ -3,6 +3,7 @@
 ![errocodes 1](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Error%20codes1.PNG)
 ![errorcodes2](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Error%20codes2.PNG)
 
+## Import.cpp
 * I001 = Not able to find entry
 * I002 = Not able to find import app
 
@@ -11,6 +12,7 @@
 * I103 = I101
 * I104 = I101
 
+## Dropin.cpp
 * D001 = Entry ID unknown
 
 * D101 = No data in request
@@ -27,6 +29,7 @@
 * D602 = CSV File reader error
 * D605 = JSON filereader error
 
+## SFTP.cpp
 * S001 = Not able to find entry
 
 * S401 = Mongo Collection clearing error
