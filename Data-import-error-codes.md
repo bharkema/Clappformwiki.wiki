@@ -42,7 +42,7 @@
 |39|SFTP|442|File error	                                    |We did not find a file with the given name	                            |S501|				
 
 ## Legend
-The response / error codes are made up by file for example S stands for SFTP. then we need to declare what type of error for example 4 this is a Collection error. and then each of hem has an ID for example 1 this wil give you the code: S501
+The response / error codes are made up by file for example S stands for SFTP. then we need to declare what type of error for example 5 this is a Collection error. and then each of hem has an ID for example 1 this wil give you the code: S501
 
 and in this example s501 means "No known action type"
 
