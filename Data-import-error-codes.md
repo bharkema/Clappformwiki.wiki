@@ -1,6 +1,6 @@
 # All error codes
 |id|File|Line|Error|Message|Code|
-|---|--|--|--|--|--|
+|--|--|--|--|--|--|
 |1|import|80|not able to find entry                             |"Could not find import with id: " + entry_id + "."                     |I001|
 |2|import|112|not able to find import app                       |"Could not find app with ID: " + app_id + "."                          |I002|
 |3|import|154|name exists already                               |"Slug: " + name + " already exists in app with id: " + app_id          |I101|
