@@ -60,7 +60,7 @@ Choose one of the methods to update the collection of this import. The modes tha
 - Update: This method updates the data based on a specific key, by default it the id key. The system checks the new data first, if the data is unknown it adds the data and updates the collection. 
 
 ### File type 
-Choose one of the desired file type for this import. When the user a selects the desired file type a drop-in zone will appear at the bottom of the form. 
+Choose one of the desired file type for this import. When the user selects the desired file type a drop-in zone will appear at the bottom of the form. 
 
 At this moment it is possible to upload the following file types:
 - CSV
