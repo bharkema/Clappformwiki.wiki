@@ -4,11 +4,12 @@
 ![errorcodes2](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Error%20codes2.PNG)
 
 ## Legend
+### File 
 * Ixxx = Import script error
 * Dxxx = Dropin error
 * Sxxx = SFTP error
 
-
+### Error type
 * x0xx = Find error
 * x1xx = Create error
 * x2xx = Delete error
