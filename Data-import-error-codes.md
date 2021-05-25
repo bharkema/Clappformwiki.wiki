@@ -8,7 +8,6 @@
 * Dxxx = Dropin error
 * Sxxx = SFTP error
 
-**
 
 * x0xx = Find error
 * x1xx = Create error
