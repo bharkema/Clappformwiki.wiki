@@ -15,12 +15,12 @@ Deactivate updates on the current import, when the action is successfully conduc
 ![disable](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Disable-import.png)
 
 ### - Activate import: 
-when an import has been deactivated you can simply activate it by clicking this button. When successfully conducted the status should change from “No” to “Yes”. From now on the current import will be active and all incoming updates can be assigned.
+When an import has been deactivated you can simply activate it by clicking this button. When successfully conducted the status should change from “No” to “Yes”. From now on the current import will be active and all incoming updates can be assigned.
 
 ![activate](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/activate-import'.png)
 
 ### - Delete import: 
-To delete an import completely the user can click the “delete import” button. When the user clicks on the button a pop-up will appear with a warning* if the user is sure to delete the import. The user has the option to continue or cancel the action, when successfully deleted the import will disappear in the import dashboard. 
+To delete an import completely the user can click the “delete import” button. When the user clicks on the button a pop-up will appear with a warning if the user is sure to delete the import. The user has the option to continue or cancel the action, when successfully deleted, the import will disappear in the import dashboard. 
 *note: after successfully deleting an import the action cannot be reverted*
 
 ![delete](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Delete-import.png)
