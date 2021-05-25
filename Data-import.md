@@ -20,7 +20,7 @@ When an import has been deactivated you can simply activate it by clicking this 
 ![activate](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/activate-import'.png)
 
 ### - Delete import: 
-To delete an import completely the user can click the “delete import” button. When the user clicks on the button a pop-up will appear with a warning if the user is sure to delete the import. The user has the option to continue or cancel the action, when successfully deleted, the import will disappear in the import dashboard. 
+To delete an import completely the user can click the “delete import” button. When the user clicks on the button a pop-up will appear with a warning if the user is sure to delete the import. The user has the option to continue or cancel the action, when successfully deleted the import will disappear in the import dashboard. 
 *note: after successfully deleting an import the action cannot be reverted*
 
 ![delete](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Delete-import.png)
@@ -30,11 +30,11 @@ To create a new import the user can navigate to the plus icon next to the search
 
 ![add screen](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/Addimportscreen.png)
 
-The user can successfully add a new import by providing the information that’s needed in the form. Each import must contain of a name, description and import type. 
-If the required fields are filled in correctly the “Create” button in the right corner will be enabled and the user gets a pop-up whether the import has succeeded or failed. When the import has successfully been created the user will be redirected to the import overview of the current import. In the case of failure an error message will be displayed containing either the front-end error message or the error from the back-end.
+The user can successfully add a new import by filling in every required field in the form. Each import must contain of name, import type and specific settings that belongs to the the import type that is chosen.
+If the required fields are filled in correctly the “Create” button in the right corner will be enabled and the user gets a pop-up whether the import has succeeded or failed. When the import has successfully been created the user will be redirected to the import overview of the current import. In the case of failed attempt an error message will be displayed containing either the front-end error message or the error from the back-end.
 General form settings
 - Name – The title of the import. Note that everything is saved in lowercase and all special characters are not allowed and will automatically be removed when the import is created.
-- Description – Description of the import. This form is free to be filled with information that should benefit the users of the import.
+- Description – Description of the import is optional. Although we recommend the user to give each import a description when the user decide to make multiple imports in the future. This will make it easier to oversee things.  
 - Import type – Choose the import type that you would like. At this moment the user has the option to choose between 2 import types: ‘SFTP’ and ‘Direct Import’. The information that needs to be provided can differ after selecting one of the types.
 
 ## SFTP form settings
