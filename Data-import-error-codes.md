@@ -45,6 +45,7 @@ and in this example s501 means "No known action type"
 
 ### SFTP.cpp
 * S001 = Not able to find entry
+* S002 = Not able to find file
 
 * S401 = Mongo Collection clearing error
 
@@ -92,4 +93,4 @@ and in this example s501 means "No known action type"
 |36|SFTP|288|No action type                                     |please call an actiontype	                                            |S501|
 |37|SFTP|374|Something went wrong clearing mongoDB collection   |"Something went wrong clearning the collection."	                    |S401|		
 |38|SFTP|410|No action type                                     |please call an actiontype	                                            |S501|				
-|39|SFTP|442|File error	                                    |We did not find a file with the given name	                            |S501|				
+|39|SFTP|442|File error	                                    |We did not find a file with the given name	                                    |S002|				
