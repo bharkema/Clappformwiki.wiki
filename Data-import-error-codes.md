@@ -52,7 +52,7 @@ and in this example s501 means "No known action type"
 * S501 = No known action type
 * S503 = Import not active
 
-##Table with all error codes
+## Table with all error codes
 |id|File|Line|Error|Message|Code|
 |--|--|--|--|--|--|
 |1|import|80|not able to find entry                             |"Could not find import with id: " + entry_id + "."                     |I001|
