@@ -62,6 +62,14 @@ and in this example s501 means "No known action type"
 |I 102|Name of the collection already exists, Please use a different name|
 |D 101|Request is empty. If this happens while on the site seek immediate contact with Clappform|
 |D 102|File was not read correctly. Please check file if it is according the rules|
+|D/S 401|Retry if possible, otherwise get in contact with Clappform|
+|D 403|Please check file if it is according the rules|
+|D 406|There are no objects to add. Make sure file is filled|
+|D/S 501|Actiontype entered is not known, Get in contact with Clappform|
+|D 502|Unknown file type, Get in contact with Clappform|
+|D/S 503|Import is inactive. You can reenable the import in the overview|
+|D 602|Please make sure the CSV file is correct|
+|D 605|Please make sure the JSON file is correct|
 
 
 ## Table with all error codes
