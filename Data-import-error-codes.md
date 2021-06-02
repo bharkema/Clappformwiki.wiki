@@ -57,6 +57,12 @@ and in this example s501 means "No known action type"
 |--|--|
 |I/D/S 001|Import entry does not exist check if the ID is correct and or get in contact with Clappform|
 |I 002|Import app does not exist please create one|
+|S 002|File is not findable on the SFTP server, Please make sure the file is on the server and make sure the name is correct|
+|I 101|Name of the import entry already exists, Please use a different name|
+|I 102|Name of the collection already exists, Please use a different name|
+|D 101|Request is empty. If this happens while on the site seek immediate contact with Clappform|
+|D 102|File was not read correctly. Please check file if it is according the rules|
+
 
 ## Table with all error codes
 |id|File|Line|Error|Message|Code|
