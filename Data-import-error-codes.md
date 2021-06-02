@@ -54,6 +54,7 @@ and in this example s501 means "No known action type"
 
 ## What to do with what error
 |Error code|Follow up actions|
+|--|--|
 |I001|Import entry does not exist check if the ID is correct and or get in contact with Clappform|
 
 
