@@ -4,5 +4,6 @@ Here you can find information about our systems:
 
 ### [Data import](https://github.com/bharkema/Clappformwiki/wiki/Data-import)
 * [Data import error codes](https://github.com/bharkema/Clappformwiki/wiki/Data-import-error-codes)
+* [Data import rules and conditions](https://github.com/bharkema/Clappformwiki/wiki/File-Conditions-&-Rules)
 ### [Query system](https://clappformorg.github.io/)
 
