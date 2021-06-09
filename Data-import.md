@@ -76,7 +76,7 @@ The import overview gives the user a better view of all the details, settings an
 If we look into the SFTP Import overview the user will see three different widgets. Each of them contains a small part of information regarding the import.
 
 ### Name and description
-The name and description of the import will be shown in the first widget. The user has the option to change the name and the description of the import within the overview. To do this you can click on the edit button in the top right corner, after clicking the edit button the user can edit the description and save. Or disregard any changes by exiting the form without saving. 
+The name and description of the import will be shown in the first widget. The name cannot be changed, the user has the option to change the description of the import within the overview. To do this you can click on the edit button in the top right corner, after clicking the edit button the user can edit the description and save. Or disregard any changes by exiting the form without saving. 
 ### Data view and settings 
 In the second widget the user can view the settings on this specific import containing the “Collection update method” and “File name”. These settings can also be changed by clicking on the edit button on the first widget. After you are finished with changing the settings you need to save the changes by clicking the save button. 
 The user has the possibility to zoom-in into the data of the import by clicking on the view-button. By clicking this button a screen will pop-up with all the data that is included within the import collection*. 
@@ -95,7 +95,7 @@ The user can scroll through the whole data-table or can filter these actions on 
 The options that are given within the import overview of the direct import are almost the same as the one from SFTP overview. The small difference is that the direct import overview includes one extra widget that contain a drop-in zone to update the data.
 
 ### Name and description 
-The name and description of the import will be shown in the first widget. The name of the import cannot be changed, so the user has the option to only change the description within the overview. To do this the user can click on the edit button in the top right corner, after clicking the edit button the user can edit the description and save. Or disregard any changes by exiting the form without saving.
+The name and description of the import will be shown in the first widget. The name of the import cannot be changed, the user has the option to change the description within the overview. To do this the user can click on the edit button in the top right corner, after clicking the edit button the user can edit the description and save. Or disregard any changes by exiting the form without saving.
 
 ### Drop Zone 
 The data import overview includes a drop zone where the user can import data manually. The drop zone can be used in two different ways, both methods are possible:
