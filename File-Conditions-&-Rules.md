@@ -6,7 +6,7 @@ Each file is linked to certain conditions and rules, to successfully upload a fi
 2. No blank spaces are allowed, every cell must contain a value
 3. No special characters allowed
 
-If the file meets all the requirements you need to save all the changes, if those were made. Try to upload the new file into Clappform.
+If the file meets all the requirements you need to save all the changes (if those were made). Try to upload the new file into Clappform.
 
 ## JSON file type
 
