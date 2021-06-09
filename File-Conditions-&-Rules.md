@@ -14,3 +14,10 @@ The JSON file consists of an object that includes an array. That array contains 
 
 Here is an example of how a JSON file should be built up correctly:
 ![json example](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/JSON%20example.PNG)
+
+## CSV/XLSX file type
+
+These file type correpond with the rules that have been mentioned earlier
+
+Here is an example of how a CSV file should be built up correctly:
+![json example](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/JSON%20example.PNG)
