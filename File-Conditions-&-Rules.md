@@ -22,4 +22,4 @@ These file type correspond with the rules that have been mentioned earlier
 
 Here is an example of how a CSV file should be built up correctly:
 
-![json example](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/JSON%20example.PNG)
+![json example](https://github.com/bharkema/Clappformwiki/blob/main/Data-import/images/csv%20example.PNG)
