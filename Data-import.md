@@ -33,7 +33,7 @@ To create a new import the user can navigate to the plus icon next to the search
 The user can successfully add a new import by filling in every required field in the form. Each import must contain of name, import type and specific settings that belongs to the the import type that is chosen.
 If the required fields are filled in correctly the “Create” button in the right corner will be enabled and the user gets a pop-up whether the import has succeeded or failed. When the import has successfully been created the user will be redirected to the import overview of the current import. In the case of failed attempt an error message will be displayed containing either the front-end error message or the error from the back-end.
 General form settings
-- Name – The title of the import. Note that everything is saved in lowercase and all special characters are not allowed and will automatically be removed when the import is created.
+- Name – The title of the import. Note that everything is saved in lowercase and all special characters are not allowed and will automatically be removed when the import is created. The slug of the collection is also equal to the import name. 
 - Description – Description of the import is optional. Although we recommend the user to give each import a description when the user decide to make multiple imports in the future. This will make it easier to oversee things.  
 - Import type – Choose the import type that you would like. At this moment the user has the option to choose between 2 import types: ‘SFTP’ and ‘Direct Import’. The information that needs to be provided can differ after selecting one of the types.
 
