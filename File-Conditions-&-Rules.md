@@ -10,6 +10,6 @@ If the file meets all the requirements you need to save all the changes (if thos
 
 ## JSON file type
 
-The JSON file consists of an object that includes a array. That array contains of objects containing data. 
+The JSON file consists of an object that includes an array. That array contains of objects containing data. 
 
 Here is an example of how a JSON file should be built up correctly:
