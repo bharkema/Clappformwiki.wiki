@@ -68,6 +68,9 @@ At this moment it is possible to upload the following file types:
 - Excel
 - Pickle (WIP)
 
+### File keys
+File keys are the variables we will use to fill with data. What is important is that the drop-in has a max size that is available. so please make sure to use a empty copy without data. of the final version you want to import. otherwise we wont be able to read the file because of the size.
+
 # Import overview
 Every import on the dashboard can be selected to go to the import overview of a specific import, when the “import overview- button” is pressed. 
 The import overview gives the user a better view of all the details, settings and changes that has been made on the current import. The options that the user has within the overview can variate depending on the import type that the user chose (SFTP or Direct import).
