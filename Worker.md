@@ -53,14 +53,14 @@ except Exception  as e: print(e)
 #Encode dataframe string to bytes and ecode this to base64 Should only be needed once
 print("encoding")
 try:
-    data_bytes = data_string.encode('ascii') #Zet alles om naar bytes
+    data_bytes = data_string.encode('utf-8') #Zet alles om naar bytes
     base64_data_bytes = base64.b64encode(data_bytes) 
 except Exception  as e: print(e) 
 
 ##set the base64 bytes to a string so it can be written in enviroment Should only be needed once
 print("writing")
 try:
-    os.environ['VARNAME'] = base64_data_bytes.decode('ascii')
+    os.environ['VARNAME'] = base64_data_bytes.decode('utf-8')
 except Exception  as e: print(e)
 ```
 ### Reading the enviroment variable:
