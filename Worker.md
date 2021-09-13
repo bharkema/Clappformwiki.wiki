@@ -1,8 +1,8 @@
 # Saving data in the enviroment
 You can save data in the worker enviroment. Using this you are able to sent data through to other scripts and get the data. You do need to watch out while using this as it does use RAM of the enviroment. so this needs to be cleared when done.
 
-### Code examples:
-Writing data to enviroment
+## Code examples:
+### Writing data to enviroment
 ```python
 #Getting data Should only be needed once
 Clappform.Auth(baseURL="YOURURL", username="USERNAME", password="PASSWORD")
@@ -31,7 +31,7 @@ try:
     os.environ['VARNAME'] = base64_data_bytes.decode('ascii')
 except Exception  as e: print(e)
 ```
-Reading the enviroment variable:
+### Reading the enviroment variable:
 ```python
 #Get the eviroment variable and decode this to original string
 print("Reading")
@@ -49,4 +49,8 @@ try:
 except Exception  as e: print(e)
 
 print("Done")
+```
+### Delete variable:
+```python
+del os.environ['VARNAME']
 ```
