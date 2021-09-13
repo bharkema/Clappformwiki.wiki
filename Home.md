@@ -7,3 +7,6 @@ Here you can find information about our systems:
 * [Data import rules and conditions](https://github.com/bharkema/Clappformwiki/wiki/File-Conditions-&-Rules)
 ### [Query system](https://clappformorg.github.io/)
 
+### [Worker system](https://github.com/bharkema/Clappformwiki/wiki/Worker)
+
+
