@@ -1,3 +1,35 @@
+# Worker in general
+The worker is functional but in a stage where it is quite easy to break. It can be used in multiple ways but please try to give it the time to finish working. Based on the size of the sript this can take a few seconds / minutes.
+
+# Using worker in Datatable / worker settings send with sync
+You can create a actionflow sync button in the data table and get variables send with the sync. 
+
+follow this set up:
+```json
+[
+  {
+    "name": "$name"
+  }
+]
+```
+
+And this for reading the settings:
+```python
+try:
+    tasksettings = self.tasksettings
+    print(tasksettings)
+    
+    if(tasksettings != ""):
+        print(self.tasksettings)
+        jsonparse = json.loads(self.tasksettings)
+        print(jsonparse["name"])
+    else:
+        print("No settings")
+except Exception  as e: print(e)
+```
+
+This wil try and find the variable name in the noSQL database and send this with the settings in the sync so it can be used in the python
+
 # Saving data in the enviroment
 You can save data in the worker enviroment. Using this you are able to sent data through to other scripts and get the data. You do need to watch out while using this as it does use RAM of the enviroment. so this needs to be cleared when done.
 
