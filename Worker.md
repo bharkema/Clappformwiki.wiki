@@ -34,41 +34,40 @@ This wil try and find the variable name in the noSQL database and send this with
 You can save data in the worker enviroment. Using this you are able to sent data through to other scripts and get the data. You do need to watch out while using this as it does use RAM of the enviroment. so this needs to be cleared when done.
 
 ## Code examples:
+### Libs to import:
+```python
+import Clappform
+import base64
+import os
+from io import StringIO 
+```
+
 ### Writing data to enviroment
 ```python
-#Getting data Should only be needed once
-Clappform.Auth(baseURL="YOURURL", username="USERNAME", password="PASSWORD")
-print("auth")
-
-App = Clappform.App("APP")
-data = App.Collection("COLLECTION").DataFrame().Read()
-print("reading done")
-
-#Convert dataframe to string Should only be needed once
-print("Converting to string")
-try: 
-    data_string = data.to_string()
-except Exception  as e: print(e)
+location_data = Clappform.App('import').Collection('location_data').DataFrame().Read()
 
 #Encode dataframe string to bytes and ecode this to base64 Should only be needed once
-print("encoding")
 try:
+    data_string = location_data.to_csv()
+
+    print("encoding")
     data_bytes = data_string.encode('utf-8') #Zet alles om naar bytes
     base64_data_bytes = base64.b64encode(data_bytes) 
-except Exception  as e: print(e) 
 
-##set the base64 bytes to a string so it can be written in enviroment Should only be needed once
-print("writing")
-try:
+    print("writing")
     os.environ['VARNAME'] = base64_data_bytes.decode('utf-8')
-except Exception  as e: print(e)
+except Exception  as e: print(e) 
 ```
 ### Reading the enviroment variable:
 ```python
 #Get the eviroment variable and decode this to original string
 print("Reading")
 try:
-    data_get = os.environ.get('location_data')
+location_data = pd.DataFrame()
+# Get the eviroment variable and decode this to original string
+print("Reading")
+try:
+    data_get = os.environ.get('VARNAME')
     print("Got enviroment variable")
 
     temp_data_bytes = data_get.encode(encoding='utf-8')
@@ -83,7 +82,8 @@ try:
     print(read_data[0:100])
     
     data = StringIO(read_data)
-    df = pd.read_csv(data)
+    location_data = pd.read_csv(data, delimiter=',')
+    print(location_data.shape)
 except Exception  as e: print(e)
 ```
 ### Delete variable:
