@@ -90,3 +90,8 @@ except Exception  as e: print(e)
 ```python
 del os.environ['VARNAME']
 ```
+
+### Send email when done:
+```python
+Clappform.Email.Create(user='YOUR_EMAIL', subject='Data Updated', content='Dear ..., The data has been updated.')
+```
