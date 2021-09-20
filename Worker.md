@@ -93,5 +93,7 @@ del os.environ['VARNAME']
 
 ### Send email when done:
 ```python
+import Clappform
+
 Clappform.Email.Create(user='YOUR_EMAIL', subject='Data Updated', content='Dear ..., The data has been updated.')
 ```
