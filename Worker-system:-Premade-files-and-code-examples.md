@@ -1,5 +1,15 @@
 Here you can find premade files / code that you just need to update with your own settings and or locations
 
+## Examples on this page:
+|File|what does it do|
+|--|--|
+|[Authentication Clappform API](https://github.com/bharkema/Clappformwiki/blob/main/Worker/Premade%20code/AuthToAPI.py)| This gives the worker authentication to pull data frames from the API. This is needed every time you want to edit or get data from clappform|
+|[Read from worker enviroment](https://github.com/bharkema/Clappformwiki/blob/main/Worker/Premade%20code/ReadFromEnvo.py)| This code allows you to read enviroment variables that you made by writing.|
+|[Write to worker enviroment](https://github.com/bharkema/Clappformwiki/blob/main/Worker/Premade%20code/WriteToEnvo.py)| This code allows you to write away data as a string to the worker enviroment. (WARNING!!) This data will be saved in the RAM of the enviroment and can be accessed when it is made. This can also degrade performance and should only be used when needed or deleted afterwards|
+
+***
+
+## Code files and examples
 * [Authentication Clappform API](https://github.com/bharkema/Clappformwiki/blob/main/Worker/Premade%20code/AuthToAPI.py)
 ```python
 import Clappform
