@@ -9,5 +9,6 @@ Here you can find information about our systems:
 ### [Query system](https://clappformorg.github.io/)
 
 ### [Worker system](https://github.com/bharkema/Clappformwiki/wiki/Worker)
+* [Worker system: Premade files and code examples](https://github.com/bharkema/Clappformwiki/wiki/Worker-system:-Premade-files-and-code-examples)
 
 
