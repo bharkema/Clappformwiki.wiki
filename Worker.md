@@ -58,6 +58,24 @@ try:
     os.environ['VARNAME'] = base64_data_bytes.decode('utf-8')
 except Exception  as e: print(e) 
 ```
+### Writing data to the websocket
+The websocket will automatically delete senddata when it has been used. to save space but also so new data can be send.
+```python
+location_data = Clappform.App('import').Collection('location_data').DataFrame().Read()
+
+#Encode dataframe string to bytes and ecode this to base64 Should only be needed once
+try:
+    data_string = location_data.to_csv()
+
+    print("encoding")
+    data_bytes = data_string.encode('utf-8') #Zet alles om naar bytes
+    base64_data_bytes = base64.b64encode(data_bytes) 
+
+    print("writing")
+    os.environ['senddata'] = base64_data_bytes.decode('utf-8')
+except Exception  as e: print(e) 
+```
+
 ### Reading the enviroment variable:
 ```python
 #Get the eviroment variable and decode this to original string
