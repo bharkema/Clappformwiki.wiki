@@ -109,6 +109,18 @@ except Exception  as e: print(e)
 del os.environ['VARNAME']
 ```
 
+### Delete items from DataFrame
+```python 
+try:
+    data_check = Clappform.App("doorstromingsmodel").Collection('input_doorstroom_keten_optimizer').DataFrame().Read()
+    to_delete = data_check[data_check['userid']==userid].index.values
+    to_delete_array = to_delete.tolist()
+    rep = Clappform.App("doorstromingsmodel").Collection('input_doorstroom_keten_optimizer').DataFrame().DeleteItems(to_delete_array)
+
+except Exception  as e: print(e)
+
+```
+
 ### Send email when done:
 ```python
 import Clappform
