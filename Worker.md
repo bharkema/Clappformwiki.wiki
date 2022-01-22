@@ -121,6 +121,17 @@ except Exception  as e: print(e)
 
 ```
 
+### set up filter and projection for Clappform collection query:
+```python
+import Clappform
+
+Filter = {"data.userid": {"$eq": 1}}
+Projection = {"_id": 0, "id": 1, "kamers": "$data.aantal_kamers","aantal_kamers": {"$add": ["$data.aantal_kamers", "$data.afstand_tot_ziekenhuis"]},"afstand":{"$add": ["$data.afstand_tot_ziekenhuis"]}}
+
+Clappform.App("test_app").Collection("test_collection").Query(filters=Filter, projection=Projection, sorting={}, original=True)
+```
+
+
 ### Send email when done:
 ```python
 import Clappform
