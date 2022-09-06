@@ -1,0 +1,1 @@
+The actionflow editor works as an BPMN editor
